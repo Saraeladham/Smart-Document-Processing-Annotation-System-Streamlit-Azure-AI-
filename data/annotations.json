@@ -1,0 +1,97 @@
+[
+  {
+    "file_name": "ID_Front.jpg",
+    "annotations": [
+      {
+        "label": "Name",
+        "value": "",
+        "bbox": [
+          336,
+          162,
+          175,
+          33
+        ]
+      },
+      {
+        "label": "Name",
+        "value": "",
+        "bbox": [
+          475,
+          141,
+          321,
+          96
+        ]
+      },
+      {
+        "label": "Invoice ID",
+        "value": "",
+        "bbox": [
+          336,
+          162,
+          175,
+          33
+        ]
+      },
+      {
+        "label": "Invoice ID",
+        "value": "",
+        "bbox": [
+          475,
+          141,
+          321,
+          96
+        ]
+      },
+      {
+        "label": "Invoice ID",
+        "value": "",
+        "bbox": [
+          374,
+          374,
+          438,
+          91
+        ]
+      },
+      {
+        "label": "Invoice ID",
+        "value": "",
+        "bbox": [
+          57,
+          348,
+          256,
+          109
+        ]
+      },
+      {
+        "label": "Invoice ID",
+        "value": "",
+        "bbox": [
+          457,
+          237,
+          348,
+          104
+        ]
+      },
+      {
+        "label": "Invoice ID",
+        "value": "",
+        "bbox": [
+          391,
+          16,
+          327,
+          87
+        ]
+      },
+      {
+        "label": "Invoice ID",
+        "value": "",
+        "bbox": [
+          75,
+          453,
+          217,
+          33
+        ]
+      }
+    ]
+  }
+]
